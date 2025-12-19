@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Google Keep Clone</title>
+
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo-area">
+      <span class="material-symbols-outlined hover">menu</span>
+      <img src="https://www.gstatic.com/images/branding/product/1x/keep_2020q4_48dp.png" />
+      <span class="logo-text">Keep</span>
+    </div>
+
+    <div class="search-area">
+      <span class="material-symbols-outlined">search</span>
+      <input type="text" id="search-bar" placeholder="Search" />
+    </div>
+
+    <span id="dark-mode-toggle" class="material-symbols-outlined hover">
+      dark_mode
+    </span>
+  </nav>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-item active" data-view="notes">
+      <span class="material-symbols-outlined">lightbulb</span>
+    </div>
+    <div class="sidebar-item" data-view="archive">
+      <span class="material-symbols-outlined">archive</span>
+    </div>
+    <div class="sidebar-item" data-view="trash">
+      <span class="material-symbols-outlined">delete</span>
+    </div>
+  </aside>
+
+  <!-- NOTE INPUT -->
+  <div class="form-container inactive-form">
+    <input type="text" id="note-text-inactive" placeholder="Take a note..." />
+  </div>
+
+  <div class="form-container active-form">
+    <input type="text" id="note-title" placeholder="Title" />
+    <input type="text" id="note-text-active" placeholder="Take a note..." />
+    <input type="text" id="note-label" placeholder="Add label (optional)" />
+
+    <div class="color-picker">
+      <span class="color" data-color="#fff" style="background:#fff"></span>
+      <span class="color" data-color="#f28b82" style="background:#f28b82"></span>
+      <span class="color" data-color="#fbbc04" style="background:#fbbc04"></span>
+      <span class="color" data-color="#ccff90" style="background:#ccff90"></span>
+      <span class="color" data-color="#a7ffeb" style="background:#a7ffeb"></span>
+    </div>
+
+    <button id="close-btn">Close</button>
+  </div>
+
+  <!-- NOTES -->
+  <div class="notes"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
